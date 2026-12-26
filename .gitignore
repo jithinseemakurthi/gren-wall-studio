@@ -1,0 +1,10 @@
+# Only source and project configuration belong here.
+*
+!/.gitignore
+!/*.py
+!/Gren-Wall.html
+!/requirements.txt
+!/voice-style.txt
+!/magnitude-model.txt
+!/SheetJS-LICENSE.txt
+!/README.md

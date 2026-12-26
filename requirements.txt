@@ -1,0 +1,16 @@
+av==16.1.0
+faster-whisper==1.2.1
+numpy==2.5.5
+onnxruntime==1.32.0
+pdfplumber==0.11.11
+psutil==7.2.2
+pycaw==20260927
+pywin32==312
+rapidocr-onnxruntime==1.4.4
+scipy==1.18.1
+sherpa-onnx==2.0.4
+sounddevice==0.5.6
+soundfile==0.14.0
+torch==2.9.1
+uiautomation==2.0.29
+vachik==0.2.2
